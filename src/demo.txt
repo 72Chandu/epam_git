@@ -6,3 +6,5 @@ commit 2 in main
 3rd time in feature
 
 i am in bug fix
+
+some change are done by other devloper
