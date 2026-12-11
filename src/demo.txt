@@ -10,3 +10,7 @@ i am in bug fix
 i dont know who change the main branch , i want to push it to git hub
 
 some change are done by other devloper
+
+it is a release section of the product version
+
+updating 2nd version
