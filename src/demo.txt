@@ -8,3 +8,5 @@ commit 2 in main
 i am in bug fix
 
 i dont know who change the main branch , i want to push it to git hub
+
+some change are done by other devloper
